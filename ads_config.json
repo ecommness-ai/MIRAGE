@@ -1,3 +1,57 @@
 {
-  "adsEnabled": true
+  "adsEnabled": true,
+  "remoteConfig": {
+    "refreshOnStartup": true,
+    "refreshIntervalMinutes": 30,
+    "requestTimeoutSeconds": 8,
+    "defaultWhenNoCache": false
+  },
+  "appOpenAds": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-9498770804139775/6414816098",
+    "showOnColdStart": true,
+    "showOnResume": true,
+    "maxPerDay": 3,
+    "minimumIntervalMinutes": 30
+  },
+  "bannerAds": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-9498770804139775/8947973499",
+    "delayAfterAppOpenSeconds": 30,
+    "position": "bottom",
+    "refreshEnabled": true,
+    "hideInFullscreenPlayer": true
+  },
+  "nativeAds": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-9498770804139775/7629705746",
+    "insertIntoMovieLists": true,
+    "insertIntoSeriesLists": true,
+    "firstAdAfterItems": 6,
+    "repeatEveryItems": 10,
+    "maxAdsPerList": 3
+  },
+  "interstitialAds": {
+    "enabled": true,
+    "adUnitId": "ca-app-pub-9498770804139775/6985648425",
+    "showBeforeMoviePlayback": true,
+    "showBeforeEpisodePlayback": true,
+    "showProbabilityPercent": 25,
+    "minimumIntervalMinutes": 15,
+    "maxPerSession": 3,
+    "maxPerDay": 5,
+    "minimumUserActionsBetweenAds": 2,
+    "neverShowOnAppLaunch": true,
+    "neverShowDuringPlayback": true,
+    "neverShowOnPause": true,
+    "neverShowOnResume": true
+  },
+  "debug": {
+    "enabled": true,
+    "logAdRequests": true,
+    "logAdLoads": true,
+    "logAdImpressions": true,
+    "logAdFailures": true,
+    "logRemoteConfig": true
+  }
 }
